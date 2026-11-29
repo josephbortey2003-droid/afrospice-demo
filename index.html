@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>AfroSpice Bistro | West African Food &amp; Lounge · 549 Commonwealth Ave, Bronx NY</title>
+<meta name="description" content="AfroSpice Bistro, 549 Commonwealth Ave, Bronx NY 10473. Jollof Queen, Street Waakye, Lizzie's Tuo Zaafi, emutuo with peanut butter soup, fufu with goat meat soup, banku and okro. Ladies Night every other Saturday. Private events. Call (718) 535-8686.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Gantari:wght@400;500;600;700&display=swap">
+<style>
+/* AfroSpice Bistro (Nov 29 2026). Reference: template-library "Headliner" (moody night photo, sign type) + their real shop sign (black, red/white letters, green awning) and teal velvet booths. Signature: floating bottom dock nav, "setlist" of signature plates, review spotlight, event request by email. See brief.md + ../SIMILARITY.md */
+:root { --bk: #0b0b0c; --red: #d3262a; --green: #176b4c; --teal: #0e5a5e; --cream: #f4efe6; --mute: #a8a39b; --h: "Bowlby One", Impact, sans-serif; --b: "Gantari", system-ui, sans-serif;
+  --awning: repeating-linear-gradient(90deg, #176b4c 0 46px, #0f4d36 46px 92px); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bk); color: var(--cream); font: 400 17px/1.65 var(--b); overflow-x: clip; padding-bottom: 96px; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+.w { width: min(1140px, 100% - 36px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--h); font-weight: 400; margin: 0; line-height: .95; text-transform: uppercase; }
+.k { font: 700 12.5px/1 var(--b); letter-spacing: .24em; text-transform: uppercase; color: var(--red); margin: 0 0 14px; }
+
+/* bottom dock nav */
+.dock { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 50; display: flex; gap: 4px; padding: 7px; background: rgba(14,14,16,.92); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,.14); border-radius: 16px; box-shadow: 0 16px 40px rgba(0,0,0,.5); }
+.dock a { text-decoration: none; font: 600 14.5px/1 var(--b); padding: 13px 16px; border-radius: 11px; color: #e8e4dc; white-space: nowrap; }
+.dock a:hover { background: rgba(255,255,255,.08); }
+.dock a.call { background: var(--red); color: #fff; }
+
+/* hero: the sign over the room */
+.hero { position: relative; min-height: min(92vh, 820px); display: grid; align-items: end; overflow: hidden; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(0deg, rgba(11,11,12,.95) 0%, rgba(11,11,12,.55) 40%, rgba(11,11,12,.25) 75%); }
+.hero .w { position: relative; z-index: 2; padding: 0 0 60px; }
+.signbox { display: inline-block; background: #050505; border: 3px solid #1d1d1f; padding: 18px 26px 14px; box-shadow: 0 0 60px rgba(211,38,42,.35); }
+.signbox h1 { font-size: clamp(54px, 10vw, 128px); line-height: .88; letter-spacing: -.01em; }
+.signbox h1 .r { color: var(--red); }
+.signbox small { display: block; text-align: right; font: 700 13px/1 var(--b); letter-spacing: .5em; color: #fff; margin-top: 6px; }
+.awn { height: 26px; background: var(--awning); margin-top: 0; width: 100%; max-width: 640px; clip-path: polygon(0 0, 100% 0, 98% 100%, 2% 100%); }
+.hero p { font-size: clamp(17px, 1.7vw, 21px); max-width: 560px; color: #e3dfd7; margin: 26px 0 22px; }
+.hero .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.pill { display: inline-flex; gap: 9px; align-items: center; font-size: 15px; padding: 10px 14px; border: 1px solid rgba(255,255,255,.3); border-radius: 10px; }
+.pill i { width: 9px; height: 9px; border-radius: 50%; background: #888; }
+.pill.on i { background: #3fd07b; box-shadow: 0 0 10px #3fd07b; }
+.btn { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font: 700 15.5px/1 var(--b); padding: 15px 22px; border-radius: 10px; border: 0; cursor: pointer; }
+.btn-r { background: var(--red); color: #fff; } .btn-c { background: var(--cream); color: var(--bk); } .btn-g { border: 1.5px solid rgba(255,255,255,.45); color: #fff; background: transparent; }
+
+/* setlist of signature plates */
+.set { padding: 100px 0 90px; position: relative; background: radial-gradient(circle at 85% 10%, rgba(14,90,94,.35), transparent 40%), var(--bk); }
+.set h2 { font-size: clamp(40px, 6vw, 78px); margin-bottom: 40px; }
+.track { display: grid; grid-template-columns: 1.5fr 1fr; gap: 18px; }
+.lead { position: relative; border-radius: 18px; overflow: hidden; min-height: 520px; }
+.lead img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.lead::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.8), rgba(0,0,0,0) 55%); }
+.lead .t { position: absolute; z-index: 1; left: 26px; bottom: 24px; right: 26px; }
+.lead .no { font-family: var(--h); color: var(--red); font-size: 22px; }
+.lead h3 { font-size: clamp(38px, 4.6vw, 60px); }
+.lead p { margin: 8px 0 0; color: #e0dcd4; max-width: 430px; }
+.list { display: flex; flex-direction: column; }
+.it { display: grid; grid-template-columns: 52px 1fr; gap: 16px; align-items: center; padding: 16px 0; border-top: 1px solid rgba(255,255,255,.12); }
+.it:last-child { border-bottom: 1px solid rgba(255,255,255,.12); }
+.it .no { font-family: var(--h); font-size: 28px; color: #555; }
+.it b { font-family: var(--h); font-weight: 400; font-size: 24px; line-height: 1; text-transform: uppercase; display: block; }
+.it span { font-size: 14.5px; color: var(--mute); }
+.it img { width: 92px; height: 70px; object-fit: cover; border-radius: 8px; }
+.extra { margin-top: 20px; color: var(--mute); font-size: 15px; }
+.extra b { color: var(--cream); }
+.apps { margin-top: 30px; padding: 22px; border-radius: 16px; background: #141416; border: 1px solid rgba(255,255,255,.1); display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.apps p { margin: 0; }
+.apps small { color: var(--mute); display: block; font-size: 14px; }
+
+/* nights: velvet booth texture */
+.nights { padding: 100px 0; position: relative;
+  background: radial-gradient(circle at 20px 20px, rgba(0,0,0,.35) 3px, transparent 4px) 0 0 / 40px 40px, linear-gradient(45deg, rgba(255,255,255,.035) 25%, transparent 25% 75%, rgba(255,255,255,.035) 75%) 0 0 / 40px 40px, linear-gradient(-45deg, rgba(255,255,255,.035) 25%, transparent 25% 75%, rgba(255,255,255,.035) 75%) 0 0 / 40px 40px, var(--teal); }
+.nights .w { display: grid; grid-template-columns: 1fr 1.1fr; gap: 50px; align-items: center; }
+.nights h2 { font-size: clamp(40px, 5.4vw, 70px); }
+.nights .ln { display: flex; gap: 12px; margin: 22px 0; flex-wrap: wrap; }
+.nights .ln div { background: rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.18); border-radius: 12px; padding: 14px 16px; }
+.nights .ln b { display: block; font-family: var(--h); font-weight: 400; font-size: 22px; }
+.ph3 { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 220px 220px; gap: 12px; }
+.ph3 img { width: 100%; height: 100%; object-fit: cover; border-radius: 14px; }
+.ph3 img:first-child { grid-row: span 2; }
+form.ev { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+form.ev label { display: grid; gap: 5px; font-size: 13.5px; font-weight: 600; color: #d9ecea; }
+form.ev .full { grid-column: 1 / -1; }
+form.ev input, form.ev select { font: 400 16px/1.4 var(--b); padding: 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,.25); background: rgba(0,0,0,.35); color: #fff; width: 100%; }
+form.ev small { color: #bfd9d6; font-size: 13px; }
+
+/* review spotlight */
+.spot { padding: 100px 0; text-align: center; background: var(--bk); position: relative; }
+.spot::before { content: ""; position: absolute; left: 50%; top: 40px; width: 520px; height: 520px; transform: translateX(-50%); background: radial-gradient(circle, rgba(211,38,42,.22), transparent 65%); pointer-events: none; }
+.spot .score { font-family: var(--h); font-size: 20px; color: var(--red); letter-spacing: .04em; }
+.spot blockquote { position: relative; margin: 22px auto 16px; max-width: 820px; font-family: var(--h); font-size: clamp(26px, 3.4vw, 42px); line-height: 1.12; text-transform: uppercase; min-height: 3.5em; display: grid; place-items: center; }
+.spot cite { position: relative; font-style: normal; color: var(--mute); }
+.dots { margin-top: 20px; display: flex; gap: 10px; justify-content: center; position: relative; }
+.dots button { width: 12px; height: 12px; border-radius: 50%; border: 0; background: #444; cursor: pointer; padding: 0; }
+.dots button.on { background: var(--red); }
+
+/* the sign out front: visit */
+.visit { padding: 0 0 70px; }
+.front { border-radius: 20px; overflow: hidden; display: grid; grid-template-columns: 1.15fr 1fr; background: #121214; }
+.front img { width: 100%; height: 100%; object-fit: cover; min-height: 360px; }
+.front .in { padding: 34px; }
+.front .awn2 { height: 18px; background: var(--awning); }
+.front h2 { font-size: clamp(32px, 3.8vw, 46px); margin-bottom: 8px; }
+.hrs { display: grid; grid-template-columns: 1fr auto; margin: 18px 0; }
+.hrs div { padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.1); font-size: 15.5px; }
+.hrs .x { color: #ff7a7a; }
+.hrs .td { color: #fff; font-weight: 700; }
+.foot { text-align: center; color: var(--mute); font-size: 13.5px; padding: 10px 16px 20px; }
+
+@media (max-width: 900px) {
+  .track, .nights .w, .front { grid-template-columns: 1fr; }
+  .lead { min-height: 380px; }
+  .ph3 { grid-template-rows: 160px 160px; }
+  .set, .nights, .spot { padding: 64px 0; }
+  form.ev { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .dock { left: 10px; right: 10px; transform: none; justify-content: space-between; bottom: 10px; }
+  .dock a { padding: 12px 10px; font-size: 13.5px; }
+  .dock a.hide-s { display: none; }
+  .it { grid-template-columns: 40px 1fr; }
+  .it img { width: 72px; height: 58px; }
+  .signbox { padding: 14px 16px 10px; }
+}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<nav class="dock" aria-label="Main"><a href="#plates">Food</a><a href="#nights">Nights &amp; events</a><a href="#visit" class="hide-s">Visit</a><a class="call" href="tel:+17185358686">Call to order</a></nav>
+
+<section class="hero">
+  <img src="img/booths.webp" alt="Guests at the teal velvet booths inside AfroSpice Bistro">
+  <div class="w">
+    <div class="signbox"><h1>Afro<span class="r">Spice</span></h1><small>BISTRO · BRONX</small></div>
+    <div class="awn" aria-hidden="true"></div>
+    <p>Ghanaian and West African plates on Commonwealth Avenue. Jollof Queen, TZ, waakye, fufu and soups, and nights worth dressing up for.</p>
+    <div class="row"><a class="btn btn-r" href="#plates">See the plates</a><span class="pill" id="open"><i></i><span>549 Commonwealth Ave</span></span></div>
+  </div>
+</section>
+
+<section class="set" id="plates"><div class="w">
+  <p class="k">The signature plates</p>
+  <h2>Tonight's setlist</h2>
+  <div class="track">
+    <div class="lead"><img src="img/tilapia.webp" alt="Grilled tilapia with banku and pepper sauce"><div class="t"><span class="no">01</span><h3>Grilled tilapia &amp; banku</h3><p>Whole grilled tilapia with banku and fresh pepper.</p></div></div>
+    <div class="list">
+      <div class="it"><span class="no">02</span><div><b>Jollof Queen</b><span>Our jollof, the dish people mention most</span></div></div>
+      <div class="it"><span class="no">03</span><div><b>Lizzie's Tuo Zaafi</b><span>TZ, a Northern Ghana favourite</span></div></div>
+      <div class="it"><span class="no">04</span><div><b>Street Waakye</b><span>Rice and beans, street style</span></div></div>
+      <div class="it"><span class="no">05</span><div><b>Emutuo</b><span>Rice balls with peanut butter soup</span></div></div>
+      <div class="it"><span class="no">06</span><div><b>Fufu &amp; Goat Soup</b><span>Fufu with goat meat soup</span></div></div>
+      <p class="extra">Also: <b>banku with okro</b> and fried yams.</p>
+    </div>
+  </div>
+  <div class="apps"><p><b>Order for pickup or delivery</b><small>Call us direct, or find us on African Dishout, Uber Eats, DoorDash and Grubhub.</small></p><a class="btn btn-c" href="tel:+17185358686">(718) 535-8686</a></div>
+</div></section>
+
+<section class="nights" id="nights"><div class="w">
+  <div>
+    <p class="k" style="color:#ffd0d0">Nights &amp; private events</p>
+    <h2>Ladies Night, every other Saturday</h2>
+    <div class="ln"><div><b>Ladies Night</b>Every other Saturday</div><div><b>Private events</b>Birthdays, anniversaries, parties</div></div>
+    <p>Got a special event coming up? You bring the occasion, we bring the food and the vibe. Send us the details and we'll get back to you.</p>
+    <form class="ev" id="ev">
+      <label>Your name<input id="n" required autocomplete="name"></label>
+      <label>Occasion<select id="o"><option>Birthday</option><option>Anniversary</option><option>Private party</option><option>Corporate</option><option>Other</option></select></label>
+      <label>Date<input id="d" type="date"></label>
+      <label>Guests<input id="g" type="number" min="2" placeholder="e.g. 25"></label>
+      <button class="btn btn-c full" type="submit">Email us about my event</button>
+      <small class="full">Opens your email to Afrospicebistro@gmail.com with the details filled in.</small>
+    </form>
+  </div>
+  <div class="ph3"><img src="img/party.webp" alt="Guests at an AfroSpice night"><img src="img/dj.webp" alt="DJ playing at AfroSpice"><img src="img/cocktail.webp" alt="Cocktails on the bar"></div>
+</div></section>
+
+<section class="spot">
+  <div class="score">4.9 ★ from 164 Google reviews</div>
+  <blockquote id="q"></blockquote>
+  <cite id="c"></cite>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section class="visit" id="visit"><div class="w">
+  <div class="front">
+    <img src="img/sign.webp" alt="The AfroSpice Bistro sign and green awning on Commonwealth Avenue">
+    <div><div class="awn2"></div><div class="in">
+      <h2>Find the green awning</h2>
+      <p style="margin:0;color:#dcd8d0">549 Commonwealth Avenue<br>Bronx, NY 10473</p>
+      <div class="hrs" id="hrs">
+        <div data-d="1">Monday</div><div data-d="1" class="x">Closed</div>
+        <div data-d="2">Tuesday</div><div data-d="2">11am to 10pm</div>
+        <div data-d="3">Wednesday</div><div data-d="3">11am to 10pm</div>
+        <div data-d="4">Thursday</div><div data-d="4">11am to 10pm</div>
+        <div data-d="5">Friday</div><div data-d="5">11am to 10pm</div>
+        <div data-d="6">Saturday</div><div data-d="6">11am to 10pm</div>
+        <div data-d="0">Sunday</div><div data-d="0">1pm to 10pm</div>
+      </div>
+      <div class="row" style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-r" href="https://www.google.com/maps/search/?api=1&amp;query=AfroSpice%20Bistro%2C%20549%20Commonwealth%20Ave%2C%20Bronx%20NY" target="_blank" rel="noopener">Directions</a><a class="btn btn-g" href="https://www.instagram.com/afrospice_bistro/" target="_blank" rel="noopener">@afrospice_bistro</a></div>
+    </div></div>
+  </div>
+</div></section>
+<p class="foot">© AfroSpice Bistro · Bronx, New York</p>
+
+<script>
+const Q = [["Their food was so delicious. My family and I felt like home. We had TZ and Banku with okro and crab. It was very yummy.", "Victoria Ntow, Google review"],
+           ["It's a beautiful family driven place I love it. The food is delicious", "Terrell Graham, Google review"],
+           ["I love their food… Tastes great", "Isaac Obuobi, Google review"]];
+let qi = 0; const dots = document.getElementById('dots');
+Q.forEach((_, i) => { const b = document.createElement('button'); b.setAttribute('aria-label', 'Review ' + (i + 1)); b.onclick = () => { qi = i; showQ(); }; dots.appendChild(b); });
+function showQ() { document.getElementById('q').textContent = '"' + Q[qi][0] + '"'; document.getElementById('c').textContent = Q[qi][1]; [...dots.children].forEach((b, i) => b.classList.toggle('on', i === qi)); }
+showQ(); setInterval(() => { qi = (qi + 1) % Q.length; showQ(); }, 7000);
+document.getElementById('ev').addEventListener('submit', e => {
+  e.preventDefault(); const v = id => document.getElementById(id).value.trim();
+  const dt = v('d') ? new Date(v('d') + 'T00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }) : 'not set';
+  const body = `Hi AfroSpice Bistro,\n\nI'd like to book an event.\nName: ${v('n')}\nOccasion: ${v('o')}\nDate: ${dt}\nGuests: ${v('g') || 'not sure yet'}\n\nThanks!`;
+  location.href = 'mailto:Afrospicebistro@gmail.com?subject=' + encodeURIComponent('Event enquiry: ' + v('o')) + '&body=' + encodeURIComponent(body);
+});
+try {
+  const p = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date());
+  const v = t => (p.find(x => x.type === t) || {}).value; const d = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(v('weekday')); const h = +v('hour') % 24 + (+v('minute')) / 60;
+  const H = d === 1 ? null : (d === 0 ? [13, 22] : [11, 22]); const on = H && h >= H[0] && h < H[1];
+  const el = document.getElementById('open'); el.classList.toggle('on', !!on); el.querySelector('span').textContent = on ? 'Open now · 549 Commonwealth Ave' : 'Closed now · 549 Commonwealth Ave';
+  document.querySelectorAll(`#hrs div[data-d="${d}"]`).forEach(x => x.classList.add('td'));
+} catch (e) {}
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/afrospice-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
